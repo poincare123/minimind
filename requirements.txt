@@ -23,7 +23,8 @@ jinja2==3.1.2
 jsonlines==4.0.0
 trl==0.13.0
 ujson==5.1.0
-wandb==0.18.3
+# wandb==0.18.3 disable this due to the upgrade of wandb
+wandb==0.27.0
 streamlit==1.50.0
 einops==0.8.1
 swanlab==0.7.11
